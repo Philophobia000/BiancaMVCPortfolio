@@ -1,0 +1,14 @@
+<h2>My Projects</h2>
+<div class="row">
+    @foreach (var project in new[] { "Student Profile App", "Library System", "E-Commerce Demo" })
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">@project</h5>
+                    <p class="card-text">Built with ASP.NET Core MVC – Front-end focus.</p>
+                </div>
+            </div>
+        </div>
+    }
+</div>

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11520.95 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BiancaMVCPortfolio", "BiancaMVCPortfolio.csproj", "{76316540-4B03-BFF1-2573-11DD2FBF788B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76316540-4B03-BFF1-2573-11DD2FBF788B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76316540-4B03-BFF1-2573-11DD2FBF788B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76316540-4B03-BFF1-2573-11DD2FBF788B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76316540-4B03-BFF1-2573-11DD2FBF788B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BEEE7D41-3219-4C3E-B662-C9C60FCF3F95}
+	EndGlobalSection
+EndGlobal
